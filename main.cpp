@@ -33,20 +33,33 @@ void balanced_sum() {
     (void)balanced;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
 extern "C" int mellow_meadow();
-extern "C" void gentle_spruce();
-extern "C" void amber_harbor();
-extern "C" void bright_spruce();
-extern "C" void ivory_lantern();
+extern "C" void swift_lantern();
+extern "C" void hidden_canyon();
 
 int main() {
     reverse_digits();
     gcd_triple();
     is_even();
     balanced_sum();
-    gentle_spruce();
-    amber_harbor();
-    bright_spruce();
-    ivory_lantern();
+    divisor_count();
+    double_value();
+    swift_lantern();
+    hidden_canyon();
     return mellow_meadow();
 }
